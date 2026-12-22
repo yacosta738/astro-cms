@@ -6,12 +6,3 @@ max_retries = 3
 user_agent = "Mozilla/5.0 (compatible; lychee/0.18.1)"
 verbose = "warn"
 scheme = ["https", "http"]
-
-# Exclude feature.mdx (contains /monolingual/ placeholder links to nonexistent route)
-exclude_path = [
-  "src/pages/ar/feature.mdx",
-  "src/pages/en/feature.mdx",
-  "src/pages/es/feature.mdx",
-  "src/pages/ja/feature.mdx",
-  "src/pages/zh-cn/feature.mdx",
-]
