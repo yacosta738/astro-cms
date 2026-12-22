@@ -9,10 +9,8 @@ repos:
     rev: v0.15.1
     hooks:
       - id: lychee
-        # CLI --exclude-path overrides the config list in Lychee v0.15.1.
-        exclude: ^src/pages/(ar|en|es|ja|zh-cn)/feature\.mdx$
         # Optionally include additional CLI arguments
-        args: ["--no-progress", "--exclude-path", "node_modules", "--exclude-path", "public/admin"]
+        args: ["--no-progress", "--root-dir", ".", "--exclude-path", "node_modules", "--exclude-path", "public/admin"]
   - repo: local
     hooks:
       - id: run-check-script
