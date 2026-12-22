@@ -15,7 +15,6 @@
 │   │   ├───image-actions.yml
 │   │   ├───links.yml
 │   │   └───pagespeed-insights.yml
-│   ├───.DS_Store
 │   ├───FUNDING.yml
 │   ├───PULL_REQUEST_TEMPLATE.md
 │   └───dependabot.yml
@@ -30,7 +29,6 @@
 ├───public/
 │   ├───admin/
 │   │   └───config.yml
-│   ├───.DS_Store
 │   ├───android-icon.png
 │   ├───apple-touch-icon.png
 │   ├───favicon.png
@@ -91,7 +89,6 @@
 │   │   │   └───hero.svg
 │   │   ├───zh-cn/
 │   │   │   └───hero.svg
-│   │   ├───.DS_Store
 │   │   ├───astro-logo.svg
 │   │   └───symbol.svg
 │   ├───components/
@@ -102,7 +99,6 @@
 │   │   │   ├───LocaleSuggest.astro
 │   │   │   ├───LocalesHomeList.astro
 │   │   │   └───NotTranslateCaution.astro
-│   │   ├───.DS_Store
 │   │   ├───Footer.astro
 │   │   ├───Header.astro
 │   │   ├───OptimizedPicture.astro
@@ -117,31 +113,24 @@
 │   │   │   │   └───john-doe.json
 │   │   │   ├───ja/
 │   │   │   │   └───john-doe.json
-│   │   │   ├───zh-cn/
-│   │   │   │   └───john-doe.json
-│   │   │   └───.DS_Store
+│   │   │   └───zh-cn/
+│   │   │       └───john-doe.json
 │   │   ├───blog/
 │   │   │   ├───ar/
-│   │   │   │   ├───2025/
-│   │   │   │   │   └───...
-│   │   │   │   └───.DS_Store
+│   │   │   │   └───2025/
+│   │   │   │       └───...
 │   │   │   ├───en/
-│   │   │   │   ├───2025/
-│   │   │   │   │   └───...
-│   │   │   │   └───.DS_Store
+│   │   │   │   └───2025/
+│   │   │   │       └───...
 │   │   │   ├───es/
-│   │   │   │   ├───2025/
-│   │   │   │   │   └───...
-│   │   │   │   └───.DS_Store
+│   │   │   │   └───2025/
+│   │   │   │       └───...
 │   │   │   ├───ja/
-│   │   │   │   ├───2025/
-│   │   │   │   │   └───...
-│   │   │   │   └───.DS_Store
-│   │   │   ├───zh-cn/
-│   │   │   │   ├───2025/
-│   │   │   │   │   └───...
-│   │   │   │   └───.DS_Store
-│   │   │   └───.DS_Store
+│   │   │   │   └───2025/
+│   │   │   │       └───...
+│   │   │   └───zh-cn/
+│   │   │       └───2025/
+│   │   │           └───...
 │   │   ├───categories/
 │   │   │   ├───ar/
 │   │   │   │   ├───internet.md
@@ -156,28 +145,25 @@
 │   │   │   │   └───test.md
 │   │   │   ├───jp/
 │   │   │   │   └───internet.md
-│   │   │   ├───zh-cn/
-│   │   │   │   ├───internet.md
-│   │   │   │   └───test.md
-│   │   │   └───.DS_Store
-│   │   ├───tags/
-│   │   │   ├───ar/
-│   │   │   │   ├───ai.md
-│   │   │   │   └───test.md
-│   │   │   ├───en/
-│   │   │   │   ├───ai.md
-│   │   │   │   └───test.md
-│   │   │   ├───es/
-│   │   │   │   ├───ai.md
-│   │   │   │   └───test.md
-│   │   │   ├───ja/
-│   │   │   │   ├───ai.md
-│   │   │   │   └───test.md
-│   │   │   ├───zh-cn/
-│   │   │   │   ├───ai.md
-│   │   │   │   └───test.md
-│   │   │   └───.DS_Store
-│   │   └───.DS_Store
+│   │   │   └───zh-cn/
+│   │   │       ├───internet.md
+│   │   │       └───test.md
+│   │   └───tags/
+│   │       ├───ar/
+│   │       │   ├───ai.md
+│   │       │   └───test.md
+│   │       ├───en/
+│   │       │   ├───ai.md
+│   │       │   └───test.md
+│   │       ├───es/
+│   │       │   ├───ai.md
+│   │       │   └───test.md
+│   │       ├───ja/
+│   │       │   ├───ai.md
+│   │       │   └───test.md
+│   │       └───zh-cn/
+│   │           ├───ai.md
+│   │           └───test.md
 │   ├───i18n/
 │   │   ├───__tests__/
 │   │   │   └───i18n.test.ts
@@ -187,7 +173,6 @@
 │   │   │   ├───error.ts
 │   │   │   ├───index.ts
 │   │   │   └───theme.ts
-│   │   ├───.DS_Store
 │   │   ├───i18n.ts
 │   │   ├───index.ts
 │   │   ├───locales.ts
@@ -226,7 +211,6 @@
 │   │   │   ├───feature.mdx
 │   │   │   ├───page.mdx
 │   │   │   └───setup.mdx
-│   │   ├───.DS_Store
 │   │   ├───404.astro
 │   │   ├───admin.astro
 │   │   ├───index.astro
@@ -236,12 +220,12 @@
 │   │   ├───global.css
 │   │   ├───layout.css
 │   │   └───reset.css
-│   ├───.DS_Store
 │   ├───consts.ts
 │   ├───content.config.ts
 │   └───env.d.ts
 ├───.gitignore
 ├───.lycheeignore
+├───.node-version
 ├───.npmrc
 ├───.pre-commit-config.yaml
 ├───LICENSE
@@ -249,6 +233,8 @@
 ├───SECURITY.md
 ├───astro.config.mjs
 ├───biome.json
+├───biome_comment.patch
+├───lychee.toml
 ├───package.json
 ├───pnpm-lock.yaml
 ├───pnpm-workspace.yaml
