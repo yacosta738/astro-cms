@@ -8,4 +8,10 @@ verbose = "warn"
 scheme = ["https", "http"]
 
 # Exclude feature.mdx (contains /monolingual/ placeholder links to nonexistent route)
-exclude = ["**/feature.mdx"]
+exclude_path = [
+  "src/pages/ar/feature.mdx",
+  "src/pages/en/feature.mdx",
+  "src/pages/es/feature.mdx",
+  "src/pages/ja/feature.mdx",
+  "src/pages/zh-cn/feature.mdx",
+]
