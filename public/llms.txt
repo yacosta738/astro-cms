@@ -1,0 +1,17 @@
+# Astro i18n CMS Starter
+
+> Multilingual Astro starter template demonstrating internationalized routing, content pages and blog posts.
+
+## Documentation
+
+- [English overview](https://astro-cms-dpv.pages.dev/en/): Starter and navigation.
+- [Setup](https://astro-cms-dpv.pages.dev/en/setup/): Create and configure a project.
+- [Features](https://astro-cms-dpv.pages.dev/en/feature/): Internationalization components and behavior.
+- [Example blog](https://astro-cms-dpv.pages.dev/en/blog/): Sample articles illustrating the theme.
+
+## Translations
+
+- [Español](https://astro-cms-dpv.pages.dev/es/): Spanish overview.
+- [日本語](https://astro-cms-dpv.pages.dev/ja/): Japanese overview.
+- [简体中文](https://astro-cms-dpv.pages.dev/zh-cn/): Simplified Chinese overview.
+- [العربية](https://astro-cms-dpv.pages.dev/ar/): Arabic overview.

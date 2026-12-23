@@ -33,6 +33,7 @@
 │   ├───apple-touch-icon.png
 │   ├───favicon.png
 │   ├───favicon.svg
+│   ├───llms.txt
 │   └───ogp.png
 ├───src/
 │   ├───assets/
