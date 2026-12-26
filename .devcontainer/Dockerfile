@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/javascript-node:4-24
+FROM mcr.microsoft.com/devcontainers/javascript-node:5-24
 
 # Install latest pnpm
 RUN npm install -g pnpm
