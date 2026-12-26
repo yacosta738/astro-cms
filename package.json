@@ -7,7 +7,7 @@
 	"license": "MIT",
 	"homepage": "https://astro-cms-dpv.pages.dev/",
 	"engines": {
-		"node": ">=20.0.0"
+		"node": ">=24.0.0"
 	},
 	"scripts": {
 		"update": "pnpm update",
