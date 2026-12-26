@@ -191,6 +191,8 @@
 │   │   │   ├───index.astro
 │   │   │   ├───monolingual.astro
 │   │   │   └───rss.xml.js
+│   │   ├───__tests__/
+│   │   │   └───llms.txt.test.ts
 │   │   ├───ar/
 │   │   │   ├───feature.mdx
 │   │   │   ├───page.mdx
@@ -214,6 +216,7 @@
 │   │   ├───404.astro
 │   │   ├───admin.astro
 │   │   ├───index.astro
+│   │   ├───llms.txt.ts
 │   │   └───robots.txt.ts
 │   ├───styles/
 │   │   ├───base.css
