@@ -7,7 +7,10 @@ export const GET: APIRoute = ({ site }) => {
 	if (!site)
 		throw new Error("Astro site must be configured to generate llms.txt");
 
-	const link = (path: string) => new URL(path, site).href;
+	const base = import.meta.env.BASE_URL.endsWith("/")
+		? import.meta.env.BASE_URL
+		: `${import.meta.env.BASE_URL}/`;
+	const link = (path: string) => new URL(path, new URL(base, site)).href;
 	const locales = Object.entries(LOCALES_SETTING);
 	const englishDocs = locales.some(([locale]) => locale === "en")
 		? [

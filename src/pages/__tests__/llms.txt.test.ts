@@ -1,5 +1,5 @@
 import type { APIContext } from "astro";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 const locales = vi.hoisted(() => ({
 	en: { label: "English" },
@@ -12,6 +12,7 @@ import { GET } from "../llms.txt";
 const context = { site: new URL("https://custom.example/") } as APIContext;
 
 describe("GET /llms.txt", () => {
+	afterEach(() => vi.unstubAllEnvs());
 	it("uses configured site origin and lists only enabled locales", async () => {
 		const response = await GET(context);
 		const body = await response.text();
@@ -22,5 +23,16 @@ describe("GET /llms.txt", () => {
 		expect(body).toContain("https://custom.example/ja/");
 		expect(body).not.toContain("astro-cms-dpv.pages.dev");
 		expect(body).not.toContain("/es/");
+	});
+
+	it.each([
+		"/docs",
+		"/docs/",
+	])("prefixes discovery links for base %s", async (base) => {
+		vi.stubEnv("BASE_URL", base);
+		const body = await (await GET(context)).text();
+		for (const path of ["en/", "en/setup/", "en/feature/", "en/blog/", "ja/"])
+			expect(body).toContain(`https://custom.example/docs/${path}`);
+		expect(body).not.toContain("https://custom.example/en/");
 	});
 });
